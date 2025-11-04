@@ -30,7 +30,7 @@ This is a simple Node.js application that allows you to generate Microsoft Teams
 
 1. **Start the application:**
    ```bash
-   node index.js
+   npm start
    ```
 2. **Authenticate with your Microsoft account:**
    - Open your browser and go to `http://localhost:3000`.

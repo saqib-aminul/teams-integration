@@ -63,7 +63,7 @@ router.post("/meet/create", async (req, res) => {
     const { subject, startDateTime, endDateTime } = req.body;
     const meetingData = await createTeamsMeeting(req.session.accessToken, { subject, startDateTime, endDateTime });
 
-    res.status(201).json(meetingData.onlineMeeting || meetingData);
+    res.status(201).json(meetingData);
   } catch (e) {
     console.error(e);
     res.status(500).json({ message: "Failed to create Teams meeting" });
